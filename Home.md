@@ -4,7 +4,6 @@ Welcome to the OGX.OS wiki!
 
 ### Additional Dependencies
 > OGX.OS relies on the work of other people, credited hereby
-* [ChartJS](https://www.chartjs.org/)
 
 
 
